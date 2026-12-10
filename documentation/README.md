@@ -15,6 +15,7 @@ made along the way, and the lessons that are not obvious from the code.
 | [06-targets-and-templates.md](06-targets-and-templates.md) | The init scaffolds for esp32, rp2040 and linux |
 | [07-testing-and-ci.md](07-testing-and-ci.md) | Test layers, the golden test, CI jobs |
 | [08-lessons-learned.md](08-lessons-learned.md) | Non-obvious pitfalls hit during development and their fixes |
+| [../docs/papers/README.md](../docs/papers/README.md) | Reading list of related papers and projects |
 
 Reading order for a new contributor: 01, 02, 03, then whichever area you are
 touching. 08 is worth skimming before any change — it records the mistakes
