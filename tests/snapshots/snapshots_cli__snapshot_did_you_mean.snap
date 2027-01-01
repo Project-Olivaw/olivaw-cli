@@ -1,0 +1,5 @@
+---
+source: tests/snapshots_cli.rs
+expression: "run(&[\"info\", \"sensors/mpu650\"])"
+---
+error: no component 'sensors/mpu650' — did you mean 'sensors/mpu6050'? Run 'olivaw list sensors' to see all

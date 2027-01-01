@@ -1,0 +1,26 @@
+---
+source: tests/snapshots_cli.rs
+expression: "run(&[\"list\"])"
+---
+
+  comms
+    cmdvel-protocol     0.1.0  Drive-command text protocol + safety watchdog, transport-agnostic
+
+  drivers
+    l298n               0.1.0  L298N dual H-bridge DC motor driver — direction + PWM speed
+    led                 0.1.0  Non-blocking LED blinker state machine (off/on/slow/fast)
+
+  kinematics
+    differential-drive  0.1.0  (v, ω) twists ↔ wheel speeds, ratio-preserving saturation
+
+  sensors
+    hcsr04              0.1.0  HC-SR04 ultrasonic ranger — blocking driver, millimetres out
+    mpu6050             0.1.0  MPU-6050/6500 6-axis IMU — accel + gyro over I2C, g and °/s
+    rplidar             0.1.0  SLAMTEC RPLIDAR wire protocol — pure no_std parser
+
+  slam
+    core-types          0.1.0  Pose2 (SE(2)), ScanCloud, SlamError — 2D SLAM foundations
+    scan-matcher        0.1.0  Point-to-point ICP scan matcher with covariance and scoring
+
+  9 components, 0 installed.  Details: olivaw info <category>/<name>
+  registry v0.1.0 (embedded)

@@ -1,0 +1,27 @@
+---
+source: tests/snapshots_cli.rs
+expression: "run(&[\"info\", \"slam/scan-matcher\"])"
+---
+
+  slam/scan-matcher  v0.1.0  ·  MIT
+  Point-to-point ICP scan matcher — k-d tree correspondences, Huber weighting, covariance out
+
+  Hardware       any 2D lidar producing ScanCloud (see sensors/rplidar) · pure math
+  Compatibility  std · linux
+  Verification   verified on hardware
+                 Extracted from olivaw-slam, where this matcher runs in a live RPLIDAR C1 pipeline; synthetic-scene accuracy tests included
+
+  Files
+    src/slam/matcher/mod.rs
+    src/slam/matcher/icp.rs
+    src/slam/matcher/test_scenes.rs
+    examples/scan_match_demo.rs        (optional)
+
+  Cargo.toml additions
+    kiddo = "5"
+    nalgebra = "0.34"
+
+  Component dependencies
+    slam/core-types 0.1
+
+  Install:  olivaw add slam/scan-matcher
